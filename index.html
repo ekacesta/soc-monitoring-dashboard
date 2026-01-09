@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <title>SOC Monitoring Dashboard</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <link rel="stylesheet" href="style.css">
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+
+  <!-- HEADER -->
+  <header class="navbar">
+    <h2 class="brand">SOC Monitoring System</h2>
+    <span class="status-api">API: Not Connected</span>
+  </header>
+
+  <!-- MAIN -->
+  <main class="container">
+
+    <h1 class="title">SOCMS – Hutan Deli (TelU)</h1>
+
+    <!-- SOC COMPARISON -->
+    <section class="soc-compare">
+
+      <!-- SOC AKTUAL -->
+      <div class="soc-card placeholder">
+        <p class="soc-label">SOC Aktual (Sensor / Lab)</p>
+        <div class="soc-main">
+          <span>—</span><small>%</small>
+        </div>
+        <div class="soc-status waiting">Waiting for data</div>
+      </div>
+
+      <!-- SOC PREDIKSI ML -->
+      <div class="soc-card ml placeholder">
+        <p class="soc-label">SOC Prediksi (Machine Learning)</p>
+        <div class="soc-main">
+          <span>—</span><small>%</small>
+        </div>
+        <div class="soc-status waiting">Model not running</div>
+      </div>
+
+    </section>
+
+    <!-- PARAMETER SENSOR -->
+    <section class="param-grid">
+      <div class="param placeholder"><span>N</span><b>—</b></div>
+      <div class="param placeholder"><span>P</span><b>—</b></div>
+      <div class="param placeholder"><span>K</span><b>—</b></div>
+      <div class="param placeholder"><span>pH</span><b>—</b></div>
+      <div class="param placeholder"><span>EC</span><b>—</b></div>
+      <div class="param placeholder"><span>Moist</span><b>—</b></div>
+      <div class="param placeholder"><span>Temp</span><b>—</b></div>
+    </section>
+
+    <!-- CHART -->
+    <section class="chart-card placeholder">
+      <canvas id="socChart"></canvas>
+      <div class="chart-overlay">No SOC data available</div>
+    </section>
+
+    <!-- INDICATOR -->
+    <section class="indicator">
+      <div class="badge disabled">Low</div>
+      <div class="badge disabled">Medium</div>
+      <div class="badge disabled">High</div>
+    </section>
+
+  </main>
+
+  <footer class="footer">
+    <p>Soil Condition Monitoring Dashboard</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
